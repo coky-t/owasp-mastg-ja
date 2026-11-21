@@ -206,8 +206,8 @@
 -->
 - [MASTG-KNOW-0125](knowledge/ios/MASVS-PLATFORM/MASTG-KNOW-0125.md) アプリグループ (App Groups)
 - [MASTG-KNOW-0126](knowledge/ios/MASVS-PLATFORM/MASTG-KNOW-0126.md) キーチェーンアクセスグループ (Keychain Access Groups)
-<!--
 - [MASTG-KNOW-0127](knowledge/ios/MASVS-PLATFORM/MASTG-KNOW-0127.md) ファイル調整 API (File Coordination APIs)
+<!--
 - [MASTG-KNOW-0128](knowledge/ios/MASVS-PLATFORM/MASTG-KNOW-0128.md) Bonjour (Bonjour)
 - [MASTG-KNOW-0129](knowledge/ios/MASVS-PLATFORM/MASTG-KNOW-0129.md) アプリインテンツと AI エージェントの開示 (App Intents and AI Agent Exposure)
 - [MASTG-KNOW-0130](knowledge/ios/MASVS-PLATFORM/MASTG-KNOW-0130.md) Core Bluetooth (Core Bluetooth)
