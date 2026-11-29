@@ -218,6 +218,7 @@
       - [MASTG-KNOW-0125 アプリグループ (App Groups)](knowledge/ios/MASVS-PLATFORM/MASTG-KNOW-0125.md)
       - [MASTG-KNOW-0126 キーチェーンアクセスグループ (Keychain Access Groups)](knowledge/ios/MASVS-PLATFORM/MASTG-KNOW-0126.md)
       - [MASTG-KNOW-0127 ファイル調整 API (File Coordination APIs)](knowledge/ios/MASVS-PLATFORM/MASTG-KNOW-0127.md)
+      - [MASTG-KNOW-0128 Bonjour (Bonjour)](knowledge/ios/MASVS-PLATFORM/MASTG-KNOW-0128.md)
       - [MASTG-KNOW-0131 Core NFC (Core NFC)](knowledge/ios/MASVS-PLATFORM/MASTG-KNOW-0131.md)
       - [MASTG-KNOW-0141 カスタムキーボード (Custom Keyboards)](knowledge/ios/MASVS-PLATFORM/MASTG-KNOW-0141.md)
 
