@@ -210,8 +210,8 @@
 - [MASTG-KNOW-0128](knowledge/ios/MASVS-PLATFORM/MASTG-KNOW-0128.md) Bonjour (Bonjour)
 <!--
 - [MASTG-KNOW-0129](knowledge/ios/MASVS-PLATFORM/MASTG-KNOW-0129.md) アプリインテンツと AI エージェントの開示 (App Intents and AI Agent Exposure)
-- [MASTG-KNOW-0130](knowledge/ios/MASVS-PLATFORM/MASTG-KNOW-0130.md) Core Bluetooth (Core Bluetooth)
 -->
+- [MASTG-KNOW-0130](knowledge/ios/MASVS-PLATFORM/MASTG-KNOW-0130.md) Core Bluetooth (Core Bluetooth)
 - [MASTG-KNOW-0131](knowledge/ios/MASVS-PLATFORM/MASTG-KNOW-0131.md) Core NFC (Core NFC)
 <!--
 - [MASTG-KNOW-0139](knowledge/ios/MASVS-PLATFORM/MASTG-KNOW-0139.md) WKContentWorld (WKContentWorld)
