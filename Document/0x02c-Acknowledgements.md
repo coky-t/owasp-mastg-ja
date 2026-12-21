@@ -120,3 +120,18 @@ MAS 支持者はディスカッションに参加したり、フィードバッ�
 - MASTG の品質を維持するためのピアレビューと実用的なフィードバックに貢献しました。
 
 特にハイライトとして **OWASP MASTG v2 移行** における vulnit の多大な貢献がありました。同社のチームはテストやデモの移行作業に精力的に取り組み、MAScon Vienna 2026 カンファレンスでの公式発表に合わせて新バージョンへの円滑な移行を実現しました。
+
+### Redguard
+
+<img src="Images/Other/redguard-logo.png" style="width: 50%; border-radius: 5px; background: #fff; padding: 12px 16px; box-sizing: border-box;" />
+
+**OWASP MAS プロジェクトへの卓越した貢献により、2026 年に MAS 支持者ステータスを獲得した [Redguard](https://www.redguard.ch) に感謝します。** [彼らの業績の詳細についてはこちらをご覧ください。](https://mas.owasp.org/news/2026/12/21/new-advocate-redguard/)
+
+**影響力の大きな貢献:**
+
+- 2025 年より、月例会議や積極的なフォローアップを含む、MAS タスクフォースに積極的に参加しました。
+- ナレッジ記事、テスト、デモ、ベストプラクティスを含む、MASTG 全般にわたるプルリクエストと詳細なレビューを行いました。
+- MASWE v1.0.0 リリースに向けて 17 の脆弱性をレビューしました。
+- 動的 MASTG デモの標準となった [MASTG-TOOL-0145](../tools/generic/MASTG-TOOL-0145.md) (frooky) や、Frida スクリプト向け単体テストフレームワーク frida-test を開発しました。
+
+特にハイライトとして Redguard の取り組みである **frooky** があります。これは MASTG デモ用の Frida ベーススクリプトとして始まり、独立したプロジェクトに発展し、Frida での動的解析に構造化された入出力をもたらしました。Redguard は MAScon Vienna 2026 および MAScon Berlin 2026 においてこれについて発表を行いました。
