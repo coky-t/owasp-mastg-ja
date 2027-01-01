@@ -234,13 +234,13 @@
       - [MASTG-KNOW-0065 例外処理 (Exception Handling)](knowledge/ios/MASVS-CODE/MASTG-KNOW-0065.md)
 
     - MASVS-RESILIENCE: リバースエンジニアリングと改竄に対する耐性
-      - [MASTG-KNOW-0084](knowledge/ios/MASVS-RESILIENCE/MASTG-KNOW-0084.md) 脱獄検出 (Jailbreak Detection)
-      - [MASTG-KNOW-0085](knowledge/ios/MASVS-RESILIENCE/MASTG-KNOW-0085.md) アンチデバッグ検出 (Anti-Debugging Detection)
-      - [MASTG-KNOW-0086](knowledge/ios/MASVS-RESILIENCE/MASTG-KNOW-0086.md) ファイル完全性チェック (File Integrity Checks)
-      - [MASTG-KNOW-0087](knowledge/ios/MASVS-RESILIENCE/MASTG-KNOW-0087.md) リバースエンジニアリングツール検出 (Reverse Engineering Tools Detection)
-      - [MASTG-KNOW-0088](knowledge/ios/MASVS-RESILIENCE/MASTG-KNOW-0088.md) エミュレータ検出 (Emulator Detection)
-      - [MASTG-KNOW-0089](knowledge/ios/MASVS-RESILIENCE/MASTG-KNOW-0089.md) 難読化 (Obfuscation)
-      - [MASTG-KNOW-0090](knowledge/ios/MASVS-RESILIENCE/MASTG-KNOW-0090.md) デバイスバインディング (Device Binding)
+      - [MASTG-KNOW-0084 脱獄検出 (Jailbreak Detection)](knowledge/ios/MASVS-RESILIENCE/MASTG-KNOW-0084.md)
+      - [MASTG-KNOW-0085 アンチデバッグ検出 (Anti-Debugging Detection)](knowledge/ios/MASVS-RESILIENCE/MASTG-KNOW-0085.md)
+      - [MASTG-KNOW-0086 ストレージ完全性チェック (Storage Integrity Checks)](knowledge/ios/MASVS-RESILIENCE/MASTG-KNOW-0086.md)
+      - [MASTG-KNOW-0087 リバースエンジニアリングツール検出 (Reverse Engineering Tools Detection)](knowledge/ios/MASVS-RESILIENCE/MASTG-KNOW-0087.md)
+      - [MASTG-KNOW-0088 エミュレータ検出 (Emulator Detection)](knowledge/ios/MASVS-RESILIENCE/MASTG-KNOW-0088.md)
+      - [MASTG-KNOW-0089 難読化 (Obfuscation)](knowledge/ios/MASVS-RESILIENCE/MASTG-KNOW-0089.md)
+      - [MASTG-KNOW-0090 デバイスバインディング (Device Binding)](knowledge/ios/MASVS-RESILIENCE/MASTG-KNOW-0090.md)
 
 ### テスト
 
